@@ -2,9 +2,11 @@
   "required": true,
   "minVersion": "0.8",
   "package": "dev.luminairis.slagcompat.mixin",
+  "plugin": "dev.luminairis.slagcompat.mixin.SlagCompatMixinPlugin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "ModularToolsItemMixin"
+    "ModularToolsItemMixin",
+    "compat.irons_spellbooks.IronsSpellbooksUtilsMixin"
   ],
   "client": [
   ],
