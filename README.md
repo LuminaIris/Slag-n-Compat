@@ -34,6 +34,7 @@ Iron's Spellbooks
 - Arcane: Attacks deal bonus damage equal to 3% of your maximum mana
 - Havoc: Attacking an enemy 3 times causes an explosion
 
-Other Compat
+Other Compatibility
 -------
-TBD
+Iron's Spellbooks
+- Modular tools can be imbued with spells and upgrade orbs at an arcane anvil
