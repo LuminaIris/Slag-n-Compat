@@ -18,6 +18,4 @@ public class UnstableMobEffect extends MobEffect {
     public boolean shouldApplyEffectTickThisTick(int tickCount, int amplifier) {
         return true;
     }
-
-
 }

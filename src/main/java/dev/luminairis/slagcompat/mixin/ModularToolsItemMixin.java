@@ -3,7 +3,6 @@ package dev.luminairis.slagcompat.mixin;
 import dev.lopyluna.slag.content.items.modular.ModularItem;
 import dev.lopyluna.slag.content.items.modular.ModularToolsItem;
 import dev.lopyluna.slag.content.traits.Traits;
-import dev.lopyluna.slag.register.AllTags;
 import dev.luminairis.slagcompat.SlagCompat;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
@@ -14,7 +13,6 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
-import org.spongepowered.asm.mixin.injection.callback.LocalCapture;
 
 @SuppressWarnings("unused")
 @Mixin(ModularToolsItem.class)

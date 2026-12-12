@@ -5,7 +5,7 @@ import com.iafenvoy.iceandfire.registry.tag.IafEntityTags;
 import dev.lopyluna.slag.content.traits.TraitType;
 import dev.luminairis.slagcompat.SlagCompat;
 import dev.luminairis.slagcompat.compat.traits.CompatTrait;
-import dev.luminairis.slagcompat.compat.traits.effects.BonusDamageEffect;
+import dev.luminairis.slagcompat.compat.traits.effects.BonusDamage;
 import dev.luminairis.slagcompat.compat.traits.effects.OnHitAbility;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
@@ -15,7 +15,7 @@ import java.util.List;
 public class IceAndFireTraits extends CompatTrait {
 
     public static final TraitType DRAGONSLAYER = register(new TraitType.Builder("dragonslayer").modLoaded("iceandfire").color(0xE6A895)
-            .effect(new BonusDamageEffect(4f, List.of(IafEntityTags.FIRE_DRAGON, IafEntityTags.ICE_DRAGON, IafEntityTags.LIGHTNING_DRAGON))));
+            .effect(new BonusDamage(4f, List.of(IafEntityTags.FIRE_DRAGON, IafEntityTags.ICE_DRAGON, IafEntityTags.LIGHTNING_DRAGON))));
 
     public static final TraitType FIRE_IMBUED = register(new TraitType.Builder("fire_imbued").modLoaded("iceandfire").color(0xFF0000)
             .effect(new OnHitAbility("slagcompat:fire_imbued")));

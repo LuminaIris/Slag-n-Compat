@@ -10,8 +10,6 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
-
-
 @SuppressWarnings("unused")
 @Restriction(require = {@Condition("irons_spellbooks")})
 @Mixin(Utils.class)

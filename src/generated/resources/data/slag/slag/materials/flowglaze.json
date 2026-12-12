@@ -32,6 +32,7 @@
     {
       "trait": "slag:enchantability",
       "value": 1.0
-    }
+    },
+    "slag:flowglaze_frenzy"
   ]
 }

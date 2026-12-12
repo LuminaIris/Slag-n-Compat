@@ -14,6 +14,10 @@ public class AllCompatMobEffects {
             MobEffectCategory.HARMFUL,
             0xB9892E
     ));
+    public static final Holder<MobEffect> DAMAGE_STACK = MOB_EFFECTS.register("damage_stack", () -> new UnstableMobEffect(
+            MobEffectCategory.HARMFUL,
+            0xFFFFFF
+    ));
 
     public static void register() {}
 }

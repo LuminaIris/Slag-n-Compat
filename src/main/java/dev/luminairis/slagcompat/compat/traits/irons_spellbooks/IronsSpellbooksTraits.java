@@ -6,8 +6,8 @@ import dev.lopyluna.slag.content.traits.effects.AttributeEffect;
 import dev.luminairis.slagcompat.SlagCompat;
 import dev.luminairis.slagcompat.compat.mobeffect.AllCompatMobEffects;
 import dev.luminairis.slagcompat.compat.traits.CompatTrait;
-import dev.luminairis.slagcompat.compat.traits.effects.BonusDamageEffect;
-import dev.luminairis.slagcompat.compat.traits.effects.BonusDamageEffect.AttributeTarget;
+import dev.luminairis.slagcompat.compat.traits.effects.BonusDamage;
+import dev.luminairis.slagcompat.compat.traits.effects.BonusDamage.AttributeTarget;
 import dev.luminairis.slagcompat.compat.traits.effects.OnHitAbility;
 import io.redspace.ironsspellbooks.api.registry.AttributeRegistry;
 import io.redspace.ironsspellbooks.entity.spells.fireball.MagicFireball;
@@ -28,7 +28,7 @@ public class IronsSpellbooksTraits extends CompatTrait {
     public static final TraitType SPELL_POWER = register(new TraitType.Builder("spell_power").modLoaded("irons_spellbooks").hidden()
             .effect(AttributeEffect.equipped(AttributeRegistry.SPELL_POWER, SlagEmbers.locMC("armor"))));
     public static final TraitType ARCANE = register(new TraitType.Builder("arcane").modLoaded("irons_spellbooks").color(0x99E9FF)
-            .effect(new BonusDamageEffect(AttributeRegistry.MAX_MANA.getKey(), 0.03f, AttributeTarget.SELF)));
+            .effect(new BonusDamage(AttributeRegistry.MAX_MANA.getKey(), 0.03f, AttributeTarget.SELF)));
     public static final TraitType HAVOC = register(new TraitType.Builder("havoc").modLoaded("irons_spellbooks").color(0xB9892E)
             .effect(new OnHitAbility("slagcompat:havoc", List.of("3", "13", "5"))));
 

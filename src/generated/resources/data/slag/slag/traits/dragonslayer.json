@@ -8,7 +8,7 @@
   ],
   "effects": [
     {
-      "type": "slagcompat:bonus_damage_effect",
+      "type": "slagcompat:bonus_damage",
       "bonus_damage": 4.0,
       "target_types": [
         "iceandfire:fire_dragon",

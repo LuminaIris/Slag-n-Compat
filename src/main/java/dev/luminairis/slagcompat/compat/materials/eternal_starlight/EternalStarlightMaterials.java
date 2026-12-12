@@ -8,6 +8,7 @@ import dev.luminairis.slagcompat.SlagCompat;
 import dev.luminairis.slagcompat.compat.fluids.eternal_starlight.EternalStarlightFluids;
 import dev.luminairis.slagcompat.compat.materials.AllCompatMaterials;
 import dev.luminairis.slagcompat.compat.materials.CompatMaterial;
+import dev.luminairis.slagcompat.compat.traits.eternal_starlight.EternalStarlightTraits;
 import net.minecraft.world.item.crafting.Ingredient;
 
 /**
@@ -89,6 +90,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
             .trait(AllTraits.MINING_TIER, 1)
             .trait(AllTraits.MINING_SPEED, 1f)
             .trait(AllTraits.ENCHANTABILITY, 1f)
+            .trait(EternalStarlightTraits.FLOWGLAZE_FRENZY)
             .setTexture("shiny")
             .moltenFluid(EternalStarlightFluids.MOLTEN_FLOWGLAZE::getSource)
             .modLoaded("eternal_starlight")

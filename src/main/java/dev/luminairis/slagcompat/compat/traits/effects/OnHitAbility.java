@@ -15,8 +15,8 @@ import java.util.Map;
 
 public record OnHitAbility(String abilityKey, List<String> args) implements TraitEffect {
     public static final MapCodec<OnHitAbility> CODEC = RecordCodecBuilder.mapCodec(instance -> instance.group(
-        Codec.STRING.fieldOf("ability_key").forGetter(OnHitAbility::abilityKey),
-        Codec.STRING.listOf().fieldOf("args").forGetter(OnHitAbility::args)
+            Codec.STRING.fieldOf("ability_key").forGetter(OnHitAbility::abilityKey),
+            Codec.STRING.listOf().fieldOf("args").forGetter(OnHitAbility::args)
     ).apply(instance, OnHitAbility::new));
 
     private static final Map<String, Operation> OPERATION_MAP = new HashMap<>();
@@ -41,7 +41,7 @@ public record OnHitAbility(String abilityKey, List<String> args) implements Trai
         if (o != null) {
             o.execute(stack, target, attacker, args);
         } else {
-            SlagCompat.LOGGER.warn("No registered OnHitAbility operation for key: " + abilityKey);
+            SlagCompat.LOGGER.warn("No registered OnHitAbility operation of key {} on trait {}", abilityKey, trait.id());
         }
     }
 

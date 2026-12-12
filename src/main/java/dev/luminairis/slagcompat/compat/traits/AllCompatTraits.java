@@ -1,6 +1,7 @@
 package dev.luminairis.slagcompat.compat.traits;
 
 import dev.lopyluna.slag.content.traits.TraitType;
+import dev.luminairis.slagcompat.compat.traits.eternal_starlight.EternalStarlightTraits;
 import dev.luminairis.slagcompat.compat.traits.general.GeneralTraits;
 import dev.luminairis.slagcompat.compat.traits.iceandfire.IceAndFireTraits;
 import dev.luminairis.slagcompat.compat.traits.irons_spellbooks.IronsSpellbooksTraits;
@@ -17,6 +18,9 @@ public class AllCompatTraits {
         }
         if (ModList.get().isLoaded("irons_spellbooks")) {
             IronsSpellbooksTraits.register();
+        }
+        if (ModList.get().isLoaded("eternal_starlight")) {
+            EternalStarlightTraits.register();
         }
         GeneralTraits.register();
     }

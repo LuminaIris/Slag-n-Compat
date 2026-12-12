@@ -1,0 +1,19 @@
+{
+  "color": "#FFFFFF",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    }
+  ],
+  "effects": [
+    {
+      "type": "slagcompat:stacking_damage",
+      "damage_multiplier_per_stack": 0.1,
+      "max_stacks": 4,
+      "stack_duration": 120
+    }
+  ],
+  "id": "slag:flowglaze_frenzy",
+  "sort_order": 1120
+}

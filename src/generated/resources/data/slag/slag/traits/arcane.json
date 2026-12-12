@@ -8,7 +8,7 @@
   ],
   "effects": [
     {
-      "type": "slagcompat:bonus_damage_effect",
+      "type": "slagcompat:bonus_damage",
       "attribute_key": "irons_spellbooks:max_mana",
       "attribute_percentage": 0.03,
       "attribute_target": "self"
