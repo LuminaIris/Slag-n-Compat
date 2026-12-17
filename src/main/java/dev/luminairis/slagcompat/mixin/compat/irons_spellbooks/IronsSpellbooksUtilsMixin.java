@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 @SuppressWarnings("unused")
 @Restriction(require = {@Condition("irons_spellbooks")})
 @Mixin(Utils.class)
-public class IronsSpellbooksUtilsMixin {
+public abstract class IronsSpellbooksUtilsMixin {
     @Inject(method = "canImbue", at = @At("RETURN"), cancellable = true)
     private static void canImbue(ItemStack itemStack, CallbackInfoReturnable<Boolean> cir) {
         if (itemStack.getItem() instanceof ModularItem modular) {

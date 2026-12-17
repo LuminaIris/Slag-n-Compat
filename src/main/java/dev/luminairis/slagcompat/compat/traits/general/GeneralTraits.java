@@ -26,7 +26,7 @@ public class GeneralTraits extends CompatTrait {
     public static final TraitType FREEZING = register(new TraitType.Builder("freezing").color(0x9CDEFF)
             .effect(new OnHitAbility("slagcompat:freezing", List.of("160"))));
     public static final TraitType ARMORSLAYER = register(new TraitType.Builder("armorslayer").color(0xC9D6C5)
-            .effect(new BonusDamage(Attributes.ARMOR.getKey(), 0.4f, AttributeTarget.TARGET)));
+            .effect(BonusDamage.attributeDamageOnly(Attributes.ARMOR.getKey(), 0.4f, AttributeTarget.TARGET)));
     public static final TraitType UNBREAKABLE = register(new TraitType.Builder("unbreakable").color(0x5555FF)
             .effect(new ComponentsEffect(DataComponentPatch.builder().set(DataComponents.UNBREAKABLE, new Unbreakable(false)).build())));
 

@@ -16,7 +16,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @SuppressWarnings("unused")
 @Mixin(ModularToolsItem.class)
-public class ModularToolsItemMixin extends ModularItem {
+public abstract class ModularToolsItemMixin extends ModularItem {
     protected ModularToolsItemMixin(Properties properties) {
         super(properties);
     }

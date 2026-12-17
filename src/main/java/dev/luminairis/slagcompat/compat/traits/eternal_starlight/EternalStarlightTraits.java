@@ -45,7 +45,7 @@ public class EternalStarlightTraits extends CompatTrait {
             .effect(StackingDamage.damageMultiplierOnly(4, 120, 0.1f)));
     public static final TraitType METEOR_SHOWER = register(new TraitType.Builder("eternal_starlight/meteor_shower").modLoaded("eternal_starlight").color(0xB224FF)
             .effect(new OnHitAbility("slagcompat:eternal_starlight/meteor_shower")));
-    public static final TraitType ENERGIZED = register(new TraitType.Builder("eternal_starlight/energized").modLoaded("eternal_starlight").color(0x86879C)
+    public static final TraitType ENERGIZED = register(new TraitType.Builder("eternal_starlight/energized").modLoaded("eternal_starlight").color(0x4DD0E1)
             .effect(new OnHitAbility("slagcompat:eternal_starlight/energized")));
 
     public static void register() {

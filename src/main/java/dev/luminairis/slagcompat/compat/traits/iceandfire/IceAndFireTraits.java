@@ -15,7 +15,7 @@ import java.util.List;
 public class IceAndFireTraits extends CompatTrait {
 
     public static final TraitType DRAGONSLAYER = register(new TraitType.Builder("iceandfire/dragonslayer").modLoaded("iceandfire").color(0xE6A895)
-            .effect(new BonusDamage(4f, List.of(IafEntityTags.FIRE_DRAGON, IafEntityTags.ICE_DRAGON, IafEntityTags.LIGHTNING_DRAGON))));
+            .effect(BonusDamage.flatBonusOnly(4f, List.of(IafEntityTags.FIRE_DRAGON, IafEntityTags.ICE_DRAGON, IafEntityTags.LIGHTNING_DRAGON))));
 
     public static final TraitType FIRE_IMBUED = register(new TraitType.Builder("iceandfire/fire_imbued").modLoaded("iceandfire").color(0xFF0000)
             .effect(new OnHitAbility("slagcompat:iceandfire/fire_imbued")));

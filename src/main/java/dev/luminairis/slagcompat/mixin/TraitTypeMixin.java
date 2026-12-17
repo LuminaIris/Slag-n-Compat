@@ -11,7 +11,7 @@ import org.spongepowered.asm.mixin.Overwrite;
 import org.spongepowered.asm.mixin.Shadow;
 
 @Mixin(TraitType.class)
-public class TraitTypeMixin {
+public abstract class TraitTypeMixin {
     @Final
     @Shadow
     public ResourceLocation id;

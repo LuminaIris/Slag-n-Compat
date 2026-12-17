@@ -28,7 +28,7 @@ public class IronsSpellbooksTraits extends CompatTrait {
     public static final TraitType SPELL_POWER = register(new TraitType.Builder("irons_spellbooks/spell_power").modLoaded("irons_spellbooks").hidden()
             .effect(AttributeEffect.equipped(AttributeRegistry.SPELL_POWER, SlagEmbers.locMC("armor"))));
     public static final TraitType ARCANE = register(new TraitType.Builder("irons_spellbooks/arcane").modLoaded("irons_spellbooks").color(0x99E9FF)
-            .effect(new BonusDamage(AttributeRegistry.MAX_MANA.getKey(), 0.03f, AttributeTarget.SELF)));
+            .effect(BonusDamage.attributeDamageOnly(AttributeRegistry.MAX_MANA.getKey(), 0.03f, AttributeTarget.SELF)));
     public static final TraitType HAVOC = register(new TraitType.Builder("irons_spellbooks/havoc").modLoaded("irons_spellbooks").color(0xB9892E)
             .effect(new OnHitAbility("slagcompat:irons_spellbooks/havoc", List.of("3", "13", "5"))));
 

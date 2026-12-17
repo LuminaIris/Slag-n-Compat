@@ -32,35 +32,47 @@ public record BonusDamage(Optional<Float> bonusDamage, Optional<Float> damageMul
             TagKey.codec(Registries.ENTITY_TYPE).listOf().optionalFieldOf("target_types").forGetter(BonusDamage::targetTypes)
     ).apply(instance, BonusDamage::new));
 
-    public BonusDamage(float bonusDamage) {
-        this(Optional.of(bonusDamage), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty());
+    public static BonusDamage flatBonusOnly(float bonusDamage) {
+        return new BonusDamage(Optional.of(bonusDamage), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty());
     }
-    public BonusDamage(float bonusDamage, List<TagKey<EntityType<?>>> targetTypes) {
-        this(Optional.of(bonusDamage), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty(), Optional.of(targetTypes));
+    public static BonusDamage flatBonusOnly(float bonusDamage, List<TagKey<EntityType<?>>> targetTypes) {
+        return new BonusDamage(Optional.of(bonusDamage), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty(), Optional.of(targetTypes));
     }
-    public BonusDamage(float bonusDamage, float damageMultiplier) {
-        this(Optional.of(bonusDamage), Optional.of(damageMultiplier), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty());
+    public static BonusDamage multiplierOnly(float damageMultiplier) {
+        return new BonusDamage(Optional.empty(), Optional.of(damageMultiplier), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty());
     }
-    public BonusDamage(float bonusDamage, float damageMultiplier, List<TagKey<EntityType<?>>> targetTypes) {
-        this(Optional.of(bonusDamage), Optional.of(damageMultiplier), Optional.empty(), Optional.empty(), Optional.empty(), Optional.of(targetTypes));
+    public static BonusDamage multiplierOnly(float damageMultiplier, List<TagKey<EntityType<?>>> targetTypes) {
+        return new BonusDamage(Optional.empty(), Optional.of(damageMultiplier), Optional.empty(), Optional.empty(), Optional.empty(), Optional.of(targetTypes));
     }
-    public BonusDamage(ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget) {
-        this(Optional.empty(), Optional.empty(), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.empty());
+    public static BonusDamage attributeDamageOnly(ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget) {
+        return new BonusDamage(Optional.empty(), Optional.empty(), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.empty());
     }
-    public BonusDamage(ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget, List<TagKey<EntityType<?>>> targetTypes) {
-        this(Optional.empty(), Optional.empty(), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.of(targetTypes));
+    public static BonusDamage attributeDamageOnly(ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget, List<TagKey<EntityType<?>>> targetTypes) {
+        return new BonusDamage(Optional.empty(), Optional.empty(), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.of(targetTypes));
     }
-    public BonusDamage(float bonusDamage, ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget) {
-        this(Optional.of(bonusDamage), Optional.empty(), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.empty());
+    public static BonusDamage flatAndMultiplier(float bonusDamage, float damageMultiplier) {
+        return new BonusDamage(Optional.of(bonusDamage), Optional.of(damageMultiplier), Optional.empty(), Optional.empty(), Optional.empty(), Optional.empty());
     }
-    public BonusDamage(float bonusDamage, ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget, List<TagKey<EntityType<?>>> targetTypes) {
-        this(Optional.of(bonusDamage), Optional.empty(), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.of(targetTypes));
+    public static BonusDamage flatAndMultiplier(float bonusDamage, float damageMultiplier, List<TagKey<EntityType<?>>> targetTypes) {
+        return new BonusDamage(Optional.of(bonusDamage), Optional.of(damageMultiplier), Optional.empty(), Optional.empty(), Optional.empty(), Optional.of(targetTypes));
     }
-    public BonusDamage(float bonusDamage, float damageMultiplier, ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget) {
-        this(Optional.of(bonusDamage), Optional.of(damageMultiplier), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.empty());
+    public static BonusDamage flatAndAttribute(float bonusDamage, ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget) {
+        return new BonusDamage(Optional.of(bonusDamage), Optional.empty(), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.empty());
     }
-    public BonusDamage(float bonusDamage, float damageMultiplier, ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget, List<TagKey<EntityType<?>>> targetTypes) {
-        this(Optional.of(bonusDamage), Optional.of(damageMultiplier), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.of(targetTypes));
+    public static BonusDamage flatAndAttribute(float bonusDamage, ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget, List<TagKey<EntityType<?>>> targetTypes) {
+        return new BonusDamage(Optional.of(bonusDamage), Optional.empty(), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.of(targetTypes));
+    }
+    public static BonusDamage attributeAndMultiplier(ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget, float damageMultiplier) {
+        return new BonusDamage(Optional.empty(), Optional.of(damageMultiplier), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.empty());
+    }
+    public static BonusDamage attributeAndMultiplier(ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget, float damageMultiplier, List<TagKey<EntityType<?>>> targetTypes) {
+        return new BonusDamage(Optional.empty(), Optional.of(damageMultiplier), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.of(targetTypes));
+    }
+    public static BonusDamage flatAndAttributeAndMultiplier(float bonusDamage, ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget, float damageMultiplier) {
+        return  new BonusDamage(Optional.of(bonusDamage), Optional.of(damageMultiplier), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.empty());
+    }
+    public static BonusDamage flatAndAttributeAndMultiplier(float bonusDamage, ResourceKey<Attribute> attributeKey, float attributePercentage, AttributeTarget attributeTarget, float damageMultiplier, List<TagKey<EntityType<?>>> targetTypes) {
+        return  new BonusDamage(Optional.of(bonusDamage), Optional.of(damageMultiplier), Optional.of(attributeKey), Optional.of(attributePercentage), Optional.of(attributeTarget), Optional.of(targetTypes));
     }
 
     @Override

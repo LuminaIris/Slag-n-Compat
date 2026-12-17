@@ -26,7 +26,6 @@ import net.minecraft.data.recipes.ShapedRecipeBuilder;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.material.Fluid;
 import net.neoforged.fml.ModList;
@@ -68,6 +67,10 @@ public class CompatRecipeDatagen extends RecipeProvider implements IConditionBui
                 .unlockedBy("has_golem_steel_ingot", has(AllTags.itemC("ingots/golem_steel")))
                 .unlockedBy("has_malarite_gem", has(AllTags.itemC("gems/malarite")))
                 .save(recipeOutput.withConditions(new ModLoadedCondition("eternal_starlight")), SlagEmbers.loc(SlagCompat.MODID, "alloying/unrealium"));
+        AlloyingRecipeBuilder.create(EternalStarlightFluids.MOLTEN_GOLEM_STEEL.getSource(), MelterBE.INGOT_SIZE,
+                fluid(EternalStarlightFluids.MOLTEN_DEEPSILVER.getSource(), MelterBE.INGOT_SIZE * 3), fluid(EternalStarlightFluids.MOLTEN_GOLEM_STEEL.getSource(), MelterBE.NUGGET_SIZE * 2))
+                .unlockedBy("has_golem_steel_ingot", has(AllTags.itemC("ingots/golem_steel")))
+                .save(recipeOutput.withConditions(new ModLoadedCondition("eternal_starlight")), SlagEmbers.loc(SlagCompat.MODID, "alloying/golem_steel"));
 
         // recipes that use specific mod items
         if (ModList.get().isLoaded("eternal_starlight")) {

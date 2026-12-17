@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    }
+  ],
+  "type": "slag:alloying",
+  "ingredients": [
+    {
+      "amount": 216,
+      "fluid": "slagcompat:molten_deepsilver"
+    },
+    {
+      "amount": 16,
+      "fluid": "slagcompat:molten_golem_steel"
+    }
+  ],
+  "result": {
+    "amount": 72,
+    "id": "slagcompat:molten_golem_steel"
+  }
+}

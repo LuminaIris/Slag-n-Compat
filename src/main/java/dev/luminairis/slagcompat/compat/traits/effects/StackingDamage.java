@@ -6,7 +6,6 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 import dev.lopyluna.slag.content.traits.Trait;
 import dev.lopyluna.slag.content.traits.TraitEffect;
 import dev.lopyluna.slag.content.traits.Traits;
-import dev.luminairis.slagcompat.SlagCompat;
 import dev.luminairis.slagcompat.compat.mobeffect.AllCompatMobEffects;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.tags.TagKey;
