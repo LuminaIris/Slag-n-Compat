@@ -23,7 +23,7 @@
     },
     {
       "trait": "slag:mining_tier",
-      "value": 1.0
+      "value": 5.0
     },
     {
       "trait": "slag:mining_speed",

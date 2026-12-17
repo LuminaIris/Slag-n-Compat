@@ -135,7 +135,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
     public static MaterialType AETHERSENT = register(new MaterialType.Builder("aethersent", () -> Ingredient.of(AllTags.itemC("ingots/aethersent"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 4f)
             .trait(AllTraits.DURABILITY, 1750f)
-            .trait(AllTraits.MINING_TIER, 1)
+            .trait(AllTraits.MINING_TIER, 5)
             .trait(AllTraits.MINING_SPEED, 12f)
             .trait(AllTraits.ENCHANTABILITY, 35f)
             .trait(AllTraits.ARMOR, 7.5f)
