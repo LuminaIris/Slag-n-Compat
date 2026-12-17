@@ -9,7 +9,7 @@
   "effects": [
     {
       "type": "slagcompat:on_hit_ability",
-      "ability_key": "slagcompat:havoc",
+      "ability_key": "slagcompat:irons_spellbooks/havoc",
       "args": [
         "3",
         "13",
@@ -17,6 +17,6 @@
       ]
     }
   ],
-  "id": "slag:havoc",
-  "sort_order": 1110
+  "id": "slag:irons_spellbooks/havoc",
+  "sort_order": 1130
 }

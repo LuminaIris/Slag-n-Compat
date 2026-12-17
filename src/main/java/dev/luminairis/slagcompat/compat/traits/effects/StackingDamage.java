@@ -66,7 +66,6 @@ public record StackingDamage(int maxStacks, int stackDuration, Optional<Float> d
                 stacks = effect.getAmplifier();
             }
         }
-        SlagCompat.LOGGER.info("stacks: " + stacks);
         if (stacks >= maxStacks - 1) {
             target.addEffect(new MobEffectInstance(AllCompatMobEffects.DAMAGE_STACK, stackDuration, stacks, false, true, false));
         } else {

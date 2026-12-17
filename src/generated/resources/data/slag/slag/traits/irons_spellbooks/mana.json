@@ -8,11 +8,12 @@
   "effects": [
     {
       "type": "slag:attribute",
-      "attribute": "irons_spellbooks:spell_resist",
-      "id": "minecraft:armor"
+      "attribute": "irons_spellbooks:max_mana",
+      "id": "minecraft:armor",
+      "round": true
     }
   ],
   "hidden": true,
-  "id": "slag:spell_resist",
-  "sort_order": 1080
+  "id": "slag:irons_spellbooks/mana",
+  "sort_order": 1090
 }

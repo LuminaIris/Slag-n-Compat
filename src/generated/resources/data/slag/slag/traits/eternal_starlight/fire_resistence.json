@@ -2,17 +2,17 @@
   "conditions": [
     {
       "type": "neoforge:mod_loaded",
-      "modid": "irons_spellbooks"
+      "modid": "eternal_starlight"
     }
   ],
   "effects": [
     {
       "type": "slag:attribute",
-      "attribute": "irons_spellbooks:spell_power",
+      "attribute": "eternal_starlight:generic.fire_resistance",
       "id": "minecraft:armor"
     }
   ],
   "hidden": true,
-  "id": "slag:spell_power",
-  "sort_order": 1090
+  "id": "slag:eternal_starlight/fire_resistence",
+  "sort_order": 1140
 }

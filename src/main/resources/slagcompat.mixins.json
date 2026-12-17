@@ -6,6 +6,7 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "ModularToolsItemMixin",
+    "TraitTypeMixin",
     "compat.irons_spellbooks.IronsSpellbooksUtilsMixin"
   ],
   "client": [

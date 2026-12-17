@@ -6,7 +6,7 @@
     },
     {
       "type": "slag:cast_only",
-      "tier": 1.0
+      "tier": 4.0
     }
   ],
   "type": "minecraft:crafting_shaped",
@@ -26,6 +26,7 @@
   ],
   "result": {
     "components": {
+      "minecraft:fire_resistant": {},
       "slag:material_type": "slag:thermal_springstone",
       "slag:part_type": "slag:axe_head"
     },

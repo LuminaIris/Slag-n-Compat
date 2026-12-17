@@ -1,0 +1,27 @@
+{
+  "color": "#733B96",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    }
+  ],
+  "effects": [
+    {
+      "type": "slagcompat:on_hit_effect",
+      "amplifier": 1,
+      "duration": 80,
+      "effect": "minecraft:poison",
+      "effect_target": "target"
+    },
+    {
+      "type": "slagcompat:on_hit_effect",
+      "amplifier": 0,
+      "duration": 120,
+      "effect": "minecraft:nausea",
+      "effect_target": "target"
+    }
+  ],
+  "id": "slag:eternal_starlight/pungent",
+  "sort_order": 1180
+}

@@ -1,5 +1,5 @@
 {
-  "color": "#FF0000",
+  "color": "#ADD8E6",
   "conditions": [
     {
       "type": "neoforge:mod_loaded",
@@ -9,10 +9,10 @@
   "effects": [
     {
       "type": "slagcompat:on_hit_ability",
-      "ability_key": "slagcompat:fire_imbued",
+      "ability_key": "slagcompat:iceandfire/ice_imbued",
       "args": []
     }
   ],
-  "id": "slag:fire_imbued",
-  "sort_order": 1040
+  "id": "slag:iceandfire/ice_imbued",
+  "sort_order": 1070
 }

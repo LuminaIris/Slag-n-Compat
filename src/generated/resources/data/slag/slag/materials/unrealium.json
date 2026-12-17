@@ -15,23 +15,43 @@
   "traits": [
     {
       "trait": "slag:attack_damage",
-      "value": 1.0
+      "value": 7.0
     },
     {
       "trait": "slag:durability",
-      "value": 99.0
+      "value": 1200.0
     },
     {
       "trait": "slag:mining_tier",
-      "value": 1.0
+      "value": 5.0
     },
     {
       "trait": "slag:mining_speed",
-      "value": 1.0
+      "value": 15.0
     },
     {
       "trait": "slag:enchantability",
-      "value": 1.0
+      "value": 22.0
+    },
+    {
+      "trait": "slag:armor",
+      "value": 8.0
+    },
+    {
+      "trait": "slag:armor_toughness",
+      "value": 0.5
+    },
+    {
+      "trait": "slag:knockback_resistance",
+      "value": -0.05
+    },
+    {
+      "trait": "slag:speed",
+      "value": 0.05
+    },
+    {
+      "trait": "slag:eternal_starlight/enemy_follow_range",
+      "value": -0.15
     }
   ]
 }

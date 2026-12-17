@@ -41,7 +41,7 @@
       "trait": "slag:armor_toughness",
       "value": 6.0
     },
-    "slag:dragonslayer",
-    "slag:ice_imbued"
+    "slag:iceandfire/dragonslayer",
+    "slag:iceandfire/ice_imbued"
   ]
 }

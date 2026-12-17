@@ -42,7 +42,7 @@
       "value": 2.0
     },
     {
-      "trait": "slag:spell_resist",
+      "trait": "slag:irons_spellbooks/spell_resist",
       "value": 0.1
     }
   ]

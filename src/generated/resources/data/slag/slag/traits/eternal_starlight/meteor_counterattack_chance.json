@@ -1,0 +1,18 @@
+{
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    }
+  ],
+  "effects": [
+    {
+      "type": "slag:attribute",
+      "attribute": "eternal_starlight:generic.meteor_counterattack_chance",
+      "id": "minecraft:armor"
+    }
+  ],
+  "hidden": true,
+  "id": "slag:eternal_starlight/meteor_counterattack_chance",
+  "sort_order": 1160
+}

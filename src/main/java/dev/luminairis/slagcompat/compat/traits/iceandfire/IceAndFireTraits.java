@@ -14,22 +14,22 @@ import java.util.List;
 @SuppressWarnings("unused")
 public class IceAndFireTraits extends CompatTrait {
 
-    public static final TraitType DRAGONSLAYER = register(new TraitType.Builder("dragonslayer").modLoaded("iceandfire").color(0xE6A895)
+    public static final TraitType DRAGONSLAYER = register(new TraitType.Builder("iceandfire/dragonslayer").modLoaded("iceandfire").color(0xE6A895)
             .effect(new BonusDamage(4f, List.of(IafEntityTags.FIRE_DRAGON, IafEntityTags.ICE_DRAGON, IafEntityTags.LIGHTNING_DRAGON))));
 
-    public static final TraitType FIRE_IMBUED = register(new TraitType.Builder("fire_imbued").modLoaded("iceandfire").color(0xFF0000)
-            .effect(new OnHitAbility("slagcompat:fire_imbued")));
+    public static final TraitType FIRE_IMBUED = register(new TraitType.Builder("iceandfire/fire_imbued").modLoaded("iceandfire").color(0xFF0000)
+            .effect(new OnHitAbility("slagcompat:iceandfire/fire_imbued")));
 
-    public static final TraitType ICE_IMBUED = register(new TraitType.Builder("ice_imbued").modLoaded("iceandfire").color(0xADD8E6)
-            .effect(new OnHitAbility("slagcompat:ice_imbued")));
+    public static final TraitType ICE_IMBUED = register(new TraitType.Builder("iceandfire/ice_imbued").modLoaded("iceandfire").color(0xADD8E6)
+            .effect(new OnHitAbility("slagcompat:iceandfire/ice_imbued")));
 
-    public static final TraitType LIGHTNING_IMBUED = register(new TraitType.Builder("lightning_imbued").modLoaded("iceandfire").color(0xAF32D9)
-            .effect(new OnHitAbility("slagcompat:lightning_imbued")));
+    public static final TraitType LIGHTNING_IMBUED = register(new TraitType.Builder("iceandfire/lightning_imbued").modLoaded("iceandfire").color(0xAF32D9)
+            .effect(new OnHitAbility("slagcompat:iceandfire/lightning_imbued")));
 
     public static void register() {
-        OnHitAbility.registerOperation("slagcompat:fire_imbued", IceAndFireTraits::fireDragonsteelAbility);
-        OnHitAbility.registerOperation("slagcompat:ice_imbued", IceAndFireTraits::iceDragonsteelAbility);
-        OnHitAbility.registerOperation("slagcompat:lightning_imbued", IceAndFireTraits::lightningDragonsteelAbility);
+        OnHitAbility.registerOperation("slagcompat:iceandfire/fire_imbued", IceAndFireTraits::fireDragonsteelAbility);
+        OnHitAbility.registerOperation("slagcompat:iceandfire/ice_imbued", IceAndFireTraits::iceDragonsteelAbility);
+        OnHitAbility.registerOperation("slagcompat:iceandfire/lightning_imbued", IceAndFireTraits::lightningDragonsteelAbility);
         SlagCompat.LOGGER.info("Registering traits for mod: iceandfire");
     }
 

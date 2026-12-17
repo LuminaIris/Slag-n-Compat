@@ -5,10 +5,10 @@
       "type": "slagcompat:on_hit_ability",
       "ability_key": "slagcompat:igniting",
       "args": [
-        "4"
+        "120"
       ]
     }
   ],
   "id": "slag:igniting",
-  "sort_order": 1000
+  "sort_order": 1010
 }

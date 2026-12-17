@@ -42,10 +42,10 @@
       "value": 1.0
     },
     {
-      "trait": "slag:spell_power",
+      "trait": "slag:irons_spellbooks/spell_power",
       "value": 0.1
     },
     "slag:fire_resistant",
-    "slag:havoc"
+    "slag:irons_spellbooks/havoc"
   ]
 }

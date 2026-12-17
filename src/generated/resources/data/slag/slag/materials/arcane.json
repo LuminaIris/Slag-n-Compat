@@ -38,9 +38,9 @@
       "value": 3.0
     },
     {
-      "trait": "slag:mana",
+      "trait": "slag:irons_spellbooks/mana",
       "value": 100.0
     },
-    "slag:arcane"
+    "slag:irons_spellbooks/arcane"
   ]
 }
