@@ -16,13 +16,14 @@ Materials
 | Ice and Fire: CE        | Fire Dragonsteel, Ice Dragonsteel, Lightning Dragonsteel                                                                                | Dragonslayer, Fire Imbued, Ice Imbued, Lightning Imbued                 | In Progress |
 | Iron's Spellbooks       | Arcane, Mithril, Pyrium                                                                                                                 |                                                                         | In Progress |
 | Mekanism                | Refined Obsidian, Refined Glowstone                                                                                                     |                                                                         | In Progress |
-| Twilight Forest         | Ironwood, Steeleaf, Knightmetal, Fiery                                                                                                  | Igniting, Auto-smelting                                                 | In Progress |
+| Twilight Forest         | Ironwood, Steeleaf, Knightmetal, Fiery                                                                                                  | Armorslayer, Igniting, Auto-smelting                                    | In Progress |
 
 Traits
 -------
 General
 - Igniting: Lights enemies hit on fire
 - Freezing: Enemies take freezing damage
+- Armorslayer: Attacks deal bonus damage equal to a percentage of the target's armor
 - Unbreakable: Tool does not take any durability damage
 
 Eternal Starlight
