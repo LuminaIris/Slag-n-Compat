@@ -9,20 +9,28 @@ Mod Compatibility
 =======
 Materials
 -------
-| **Mod**                 | **Materials**                                                                                                                           | **Traits**                                              | **Status**  |
-|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|-------------|
-| Allthemodium            | Allthemodium, Vibranium, Unobtainium                                                                                                    | Unbreakable                                             | In Progress |
-| Eternal Starlight       | Deepsilver, Glacite, Thermal Springstone, Malarite, Starlit Diamond, Starfire, Flowglaze, Aramamber, Aethersent, Golem Steel, Unrealium |                                                         | In Progress |
-| Ice and Fire: CE        | Fire Dragonsteel, Ice Dragonsteel, Lightning Dragonsteel                                                                                | Dragonslayer, Fire Imbued, Ice Imbued, Lightning Imbued | In Progress |
-| Iron's Spellbooks       | Arcane, Mithril, Pyrium                                                                                                                 |                                                         | In Progress |
-| Mekanism                | Refined Obsidian, Refined Glowstone                                                                                                     |                                                         | In Progress |
-| Twilight Forest         | Ironwood, Steeleaf, Knightmetal, Fiery                                                                                                  | Igniting, Auto-smelting                                 | In Progress |
+| **Mod**                 | **Materials**                                                                                                                           | **Traits**                                                              | **Status**  |
+|-------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------|
+| Allthemodium            | Allthemodium, Vibranium, Unobtainium                                                                                                    | Unbreakable                                                             | In Progress |
+| Eternal Starlight       | Deepsilver, Glacite, Thermal Springstone, Malarite, Starlit Diamond, Starfire, Flowglaze, Aramamber, Aethersent, Golem Steel, Unrealium | Freezing, Igniting, Pungent, Starsear, Frenzy, Meteor Shower, Energized | In Progress |
+| Ice and Fire: CE        | Fire Dragonsteel, Ice Dragonsteel, Lightning Dragonsteel                                                                                | Dragonslayer, Fire Imbued, Ice Imbued, Lightning Imbued                 | In Progress |
+| Iron's Spellbooks       | Arcane, Mithril, Pyrium                                                                                                                 |                                                                         | In Progress |
+| Mekanism                | Refined Obsidian, Refined Glowstone                                                                                                     |                                                                         | In Progress |
+| Twilight Forest         | Ironwood, Steeleaf, Knightmetal, Fiery                                                                                                  | Igniting, Auto-smelting                                                 | In Progress |
 
 Traits
 -------
 General
 - Igniting: Lights enemies hit on fire
+- Freezing: Enemies take freezing damage
 - Unbreakable: Tool does not take any durability damage
+
+Eternal Starlight
+- Pungent: Applies poison and nausea on hit
+- Starsear: Applies starfire on hit
+- Frenzy: Applies a stacking damage multiplier to targets
+- Meteor Shower: Attacks rain down meteors. Has a short cooldown
+- Energized: Attacks release a burst of homing sparks. Has a short cooldown
 
 Ice and Fire
 - Dragonslayer: Attacks deal extra damage to dragons

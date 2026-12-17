@@ -114,7 +114,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
             .trait(AllTraits.MINING_SPEED, 8.5f)
             .trait(AllTraits.ENCHANTABILITY, 15f)
             .trait(AllTraits.ARMOR, 7f)
-            .trait(EternalStarlightTraits.FLOWGLAZE_FRENZY)
+            .trait(EternalStarlightTraits.FRENZY)
             .setTexture("shiny")
             .moltenFluid(EternalStarlightFluids.MOLTEN_FLOWGLAZE::getSource)
             .modLoaded("eternal_starlight")

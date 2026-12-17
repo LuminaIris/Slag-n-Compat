@@ -1,5 +1,5 @@
 {
-  "color": "#FFFFFF",
+  "color": "#66BA9E",
   "conditions": [
     {
       "type": "neoforge:mod_loaded",
@@ -14,6 +14,6 @@
       "stack_duration": 120
     }
   ],
-  "id": "slag:eternal_starlight/flowglaze_frenzy",
+  "id": "slag:eternal_starlight/frenzy",
   "sort_order": 1200
 }

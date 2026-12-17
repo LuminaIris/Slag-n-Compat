@@ -3,7 +3,6 @@ package dev.luminairis.slagcompat.compat.traits.eternal_starlight;
 import cn.leolezury.eternalstarlight.common.entity.projectile.AethersentMeteor;
 import cn.leolezury.eternalstarlight.common.entity.projectile.EnergySpark;
 import cn.leolezury.eternalstarlight.common.registry.ESAttributes;
-import cn.leolezury.eternalstarlight.common.registry.ESItems;
 import cn.leolezury.eternalstarlight.common.registry.ESMobEffects;
 import cn.leolezury.eternalstarlight.common.util.SpecialItemCooldown;
 import dev.lopyluna.slag.SlagEmbers;
@@ -42,7 +41,7 @@ public class EternalStarlightTraits extends CompatTrait {
             ));
     public static final TraitType STARSEAR = register(new TraitType.Builder("eternal_starlight/starsear").modLoaded("eternal_starlight").color(0xFC0F61)
             .effect(new OnHitEffect(ESMobEffects.STARFIRE.asHolder(), 60, 0, OnHitEffect.TARGET)));
-    public static final TraitType FLOWGLAZE_FRENZY = register(new TraitType.Builder("eternal_starlight/flowglaze_frenzy").modLoaded("eternal_starlight").color(0xFFFFFF)
+    public static final TraitType FRENZY = register(new TraitType.Builder("eternal_starlight/frenzy").modLoaded("eternal_starlight").color(0x66BA9E)
             .effect(StackingDamage.damageMultiplierOnly(4, 120, 0.1f)));
     public static final TraitType METEOR_SHOWER = register(new TraitType.Builder("eternal_starlight/meteor_shower").modLoaded("eternal_starlight").color(0xB224FF)
             .effect(new OnHitAbility("slagcompat:eternal_starlight/meteor_shower")));
