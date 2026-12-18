@@ -10,6 +10,7 @@ import dev.luminairis.slagcompat.compat.traits.AllCompatTraits;
 import dev.luminairis.slagcompat.datagen.CompatDatagen;
 import dev.luminairis.slagcompat.compat.materials.AllCompatMaterials;
 import net.neoforged.bus.api.EventPriority;
+import net.neoforged.fml.config.ModConfig;
 import org.slf4j.Logger;
 import com.mojang.logging.LogUtils;
 import net.neoforged.bus.api.IEventBus;
@@ -33,5 +34,6 @@ public class SlagCompat {
         AllCompatLangs.addTranslations();
         modEventBus.addListener(AllCompatCreativeTabs::addCreative);
         modEventBus.addListener(EventPriority.LOWEST, CompatDatagen::gatherData);
+        modContainer.registerConfig(ModConfig.Type.COMMON, SlagCompatConfig.CONFIG_SPEC);
     }
 }

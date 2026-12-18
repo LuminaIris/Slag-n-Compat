@@ -1,7 +1,6 @@
 package dev.luminairis.slagcompat.compat.fluids.eternal_starlight;
 
 import com.tterrag.registrate.util.entry.FluidEntry;
-import dev.lopyluna.slag.register.AllFluids;
 import dev.lopyluna.slag.register.AllFluids.LavaLikeFluid;
 import dev.luminairis.slagcompat.compat.fluids.CompatFluid;
 import java.util.List;
