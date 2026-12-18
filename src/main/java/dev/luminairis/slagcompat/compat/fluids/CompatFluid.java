@@ -13,12 +13,10 @@ import net.minecraft.world.level.pathfinder.PathType;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.common.SoundActions;
 import net.neoforged.neoforge.fluids.BaseFlowingFluid;
-
 import java.util.List;
 import java.util.Locale;
 import java.util.function.Supplier;
 
-import static dev.lopyluna.slag.register.AllFluids.standardFluidLavaLike;
 import static dev.luminairis.slagcompat.SlagCompat.LOGGER;
 
 public class CompatFluid {
@@ -32,7 +30,10 @@ public class CompatFluid {
         }
     }
 
-    protected static FluidBuilder<LavaLikeFluid.Flowing, Registration> newCompatMoltenFluid(Registration reg, String type, Supplier<Integer> hexColor) {
+    /**
+     * Same as AllFluids.newMoltenFluid, except registered on the namespace of the registration's mod id rather than slag
+     */
+    public static FluidBuilder<LavaLikeFluid.Flowing, Registration> newCompatMoltenFluid(Registration reg, String type, Supplier<Integer> hexColor) {
         var name = "Molten " + type;
         String id = name.toLowerCase(Locale.ROOT).replace(" ", "_");
         return compatFluidLavaLike(reg, id, TintableFluidType.create(hexColor.get(), () -> 0.025f))
@@ -66,12 +67,19 @@ public class CompatFluid {
         return reg.<LavaLikeFluid.Flowing>fluid(name, SlagEmbers.loc(reg.getModid(), "fluid/" + name + "_still"), SlagEmbers.loc(reg.getModid(), "fluid/" + name + "_flow"), typeFactory, CompatFlowing::new).tag(AllTags.HOT_FLUIDS);
     }
 
-    protected static class CompatFlowing extends LavaLikeFluid.Flowing {
+    /**
+     * LavaLikeFluid.Flowing is protected so i need to extend it
+     */
+    public static class CompatFlowing extends LavaLikeFluid.Flowing {
         public CompatFlowing(BaseFlowingFluid.Properties properties) {
             super(properties);
         }
     }
-    protected static class CompatSource extends LavaLikeFluid.Source {
+
+    /**
+     * LavaLikeFluid.Source is protected so i need to extend it
+     */
+    public static class CompatSource extends LavaLikeFluid.Source {
         public CompatSource(BaseFlowingFluid.Properties properties) {
             super(properties);
         }

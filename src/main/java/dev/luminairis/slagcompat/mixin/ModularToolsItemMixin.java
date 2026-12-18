@@ -4,6 +4,7 @@ import dev.lopyluna.slag.content.items.modular.ModularItem;
 import dev.lopyluna.slag.content.items.modular.ModularToolsItem;
 import dev.lopyluna.slag.content.traits.Traits;
 import dev.luminairis.slagcompat.SlagCompat;
+import dev.luminairis.slagcompat.SlagCompatConfig;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
@@ -32,7 +33,7 @@ public abstract class ModularToolsItemMixin extends ModularItem {
             cir.setReturnValue(false);
             return;
         }
-        for (int i = 20; i >= 0; i--) {
+        for (int i = SlagCompatConfig.CONFIG.miningTiers.getAsInt(); i >= 0; i--) {
             if (state.is(TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(SlagCompat.MODID, "incorrect_for_tier_" + i + "_tool")))) {
                 cir.setReturnValue(traits.miningTier > (float) i + .5);
                 return;
