@@ -19,7 +19,7 @@ import net.minecraft.world.item.crafting.Ingredient;
 @SuppressWarnings("unused")
 public class EternalStarlightMaterials extends CompatMaterial {
 
-    public static MaterialType DEEPSILVER = register(new MaterialType.Builder("deepsilver", () -> Ingredient.of(AllTags.itemC("ingots/deepsilver"))).setSortOrder(sortOrder)
+    public static MaterialType DEEPSILVER = register(new MaterialType.Builder(id("deepsilver"), () -> Ingredient.of(AllTags.itemC("ingots/deepsilver"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 5f)
             .trait(AllTraits.DURABILITY, 800f)
             .trait(AllTraits.MINING_TIER, 4)
@@ -34,7 +34,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
             .modLoaded("eternal_starlight")
             .register(), INGOTS, false);
 
-    public static MaterialType GLACITE = register(new MaterialType.Builder("glacite", () -> Ingredient.of(AllTags.itemC("gems/glacite"))).setSortOrder(sortOrder)
+    public static MaterialType GLACITE = register(new MaterialType.Builder(id("glacite"), () -> Ingredient.of(AllTags.itemC("gems/glacite"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 5.5f)
             .trait(AllTraits.DURABILITY, 500f)
             .trait(AllTraits.MINING_TIER, 4)
@@ -49,7 +49,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
             .modLoaded("eternal_starlight")
             .register(), GEMS, false);
 
-    public static MaterialType THERMAL_SPRINGSTONE = register(new MaterialType.Builder("thermal_springstone", () -> Ingredient.of(AllTags.itemC("ingots/thermal_springstone"))).setSortOrder(sortOrder)
+    public static MaterialType THERMAL_SPRINGSTONE = register(new MaterialType.Builder(id("thermal_springstone"), () -> Ingredient.of(AllTags.itemC("ingots/thermal_springstone"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 5f)
             .trait(AllTraits.DURABILITY, 400f)
             .trait(AllTraits.MINING_TIER, 4)
@@ -66,7 +66,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
             .modLoaded("eternal_starlight")
             .register(), INGOTS, false);
 
-    public static MaterialType MALARITE = register(new MaterialType.Builder("malarite", () -> Ingredient.of(AllTags.itemC("gems/malarite"))).setSortOrder(sortOrder)
+    public static MaterialType MALARITE = register(new MaterialType.Builder(id("malarite"), () -> Ingredient.of(AllTags.itemC("gems/malarite"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 5f)
             .trait(AllTraits.DURABILITY, 400f)
             .trait(AllTraits.MINING_TIER, 4)
@@ -80,7 +80,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
             .modLoaded("eternal_starlight")
             .register(), GEMS, false);
 
-    public static MaterialType STARLIT_DIAMOND = register(new MaterialType.Builder("starlit_diamond", () -> Ingredient.of(AllTags.itemC("gems/starlit_diamond"))).setSortOrder(sortOrder)
+    public static MaterialType STARLIT_DIAMOND = register(new MaterialType.Builder(id("starlit_diamond"), () -> Ingredient.of(AllTags.itemC("gems/starlit_diamond"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 7f)
             .trait(AllTraits.DURABILITY, 2500f)
             .trait(AllTraits.MINING_TIER, 5)
@@ -94,7 +94,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
             .modLoaded("eternal_starlight")
             .register(), GEMS, false);
 
-    public static MaterialType STARFIRE = register(new MaterialType.Builder("starfire", () -> Ingredient.of(ESItems.STARFIRE.get())).setSortOrder(sortOrder)
+    public static MaterialType STARFIRE = register(new MaterialType.Builder(id("starfire"), () -> Ingredient.of(ESItems.STARFIRE.get())).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 5.5f)
             .trait(AllTraits.DURABILITY, 1000f)
             .trait(AllTraits.MINING_TIER, 5)
@@ -107,7 +107,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
             .modLoaded("eternal_starlight")
             .register(), MISC, false);
 
-    public static MaterialType FLOWGLAZE = register(new MaterialType.Builder("flowglaze", () -> Ingredient.of(ESItems.FLOWGLAZE.get())).setSortOrder(sortOrder)
+    public static MaterialType FLOWGLAZE = register(new MaterialType.Builder(id("flowglaze"), () -> Ingredient.of(ESItems.FLOWGLAZE.get())).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 5.5f)
             .trait(AllTraits.DURABILITY, 1000f)
             .trait(AllTraits.MINING_TIER, 5)
@@ -120,7 +120,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
             .modLoaded("eternal_starlight")
             .register(), BLOCKS, false);
 
-    public static MaterialType AMARAMBER = register(new MaterialType.Builder("amaramber", () -> Ingredient.of(AllTags.itemC("ingots/amaramber"))).setSortOrder(sortOrder)
+    public static MaterialType AMARAMBER = register(new MaterialType.Builder(id("amaramber"), () -> Ingredient.of(AllTags.itemC("ingots/amaramber"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 5f)
             .trait(AllTraits.DURABILITY, 250f)
             .trait(AllTraits.MINING_TIER, 4)
@@ -132,7 +132,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
             .modLoaded("eternal_starlight")
             .register(), INGOTS, true);
 
-    public static MaterialType AETHERSENT = register(new MaterialType.Builder("aethersent", () -> Ingredient.of(AllTags.itemC("ingots/aethersent"))).setSortOrder(sortOrder)
+    public static MaterialType AETHERSENT = register(new MaterialType.Builder(id("aethersent"), () -> Ingredient.of(AllTags.itemC("ingots/aethersent"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 4f)
             .trait(AllTraits.DURABILITY, 1750f)
             .trait(AllTraits.MINING_TIER, 5)
@@ -146,7 +146,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
             .modLoaded("eternal_starlight")
             .register(), INGOTS, true);
 
-    public static MaterialType GOLEM_STEEL = register(new MaterialType.Builder("golem_steel", () -> Ingredient.of(AllTags.itemC("ingots/golem_steel"))).setSortOrder(sortOrder)
+    public static MaterialType GOLEM_STEEL = register(new MaterialType.Builder(id("golem_steel"), () -> Ingredient.of(AllTags.itemC("ingots/golem_steel"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 6f)
             .trait(AllTraits.DURABILITY, 1000f)
             .trait(AllTraits.MINING_TIER, 5)
@@ -161,7 +161,7 @@ public class EternalStarlightMaterials extends CompatMaterial {
             .modLoaded("eternal_starlight")
             .register(), INGOTS, true);
 
-    public static MaterialType UNREALIUM = register(new MaterialType.Builder("unrealium", () -> Ingredient.of(AllTags.itemC("ingots/unrealium"))).setSortOrder(sortOrder)
+    public static MaterialType UNREALIUM = register(new MaterialType.Builder(id("unrealium"), () -> Ingredient.of(AllTags.itemC("ingots/unrealium"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 7f)
             .trait(AllTraits.DURABILITY, 1200f)
             .trait(AllTraits.MINING_TIER, 5)

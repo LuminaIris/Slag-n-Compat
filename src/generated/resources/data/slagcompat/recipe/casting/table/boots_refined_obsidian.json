@@ -13,7 +13,7 @@
   },
   "result": {
     "components": {
-      "slag:material_type": "slag:refined_obsidian",
+      "slag:material_type": "slagcompat:refined_obsidian",
       "slag:part_type": "slag:boots"
     },
     "count": 1,

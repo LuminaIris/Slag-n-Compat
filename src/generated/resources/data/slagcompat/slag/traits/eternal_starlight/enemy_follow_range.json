@@ -1,0 +1,18 @@
+{
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    }
+  ],
+  "effects": [
+    {
+      "type": "slag:attribute",
+      "attribute": "eternal_starlight:generic.enemy_follow_range_multiplier",
+      "id": "minecraft:armor"
+    }
+  ],
+  "hidden": true,
+  "id": "slagcompat:eternal_starlight/enemy_follow_range",
+  "sort_order": 1170
+}

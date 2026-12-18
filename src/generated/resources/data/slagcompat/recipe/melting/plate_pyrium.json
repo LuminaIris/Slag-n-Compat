@@ -9,8 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "minecraft:fire_resistant": {},
-        "slag:material_type": "slag:pyrium",
+        "slag:material_type": "slagcompat:pyrium",
         "slag:part_type": "slag:plate"
       },
       "count": 1,

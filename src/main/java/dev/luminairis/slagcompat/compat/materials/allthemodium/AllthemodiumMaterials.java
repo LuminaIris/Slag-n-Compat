@@ -17,7 +17,7 @@ import java.util.List;
 @SuppressWarnings("unused")
 public class AllthemodiumMaterials extends CompatMaterial {
 
-    public static final MaterialType ALLTHEMODIUM = register(new MaterialType.Builder("allthemodium", () -> Ingredient.of(AllTags.itemC("ingots/allthemodium"))).setSortOrder(sortOrder)
+    public static final MaterialType ALLTHEMODIUM = register(new MaterialType.Builder(id("allthemodium"), () -> Ingredient.of(AllTags.itemC("ingots/allthemodium"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 17f)
             .trait(AllTraits.DURABILITY, 9001f)
             .trait(AllTraits.MINING_TIER, 7)
@@ -32,7 +32,7 @@ public class AllthemodiumMaterials extends CompatMaterial {
             .modLoaded("allthemodium")
             .register(), INGOTS, true);
 
-    public static final MaterialType VIBRANIUM = register(new MaterialType.Builder("vibranium", () -> Ingredient.of(AllTags.itemC("ingots/vibranium"))).setSortOrder(sortOrder)
+    public static final MaterialType VIBRANIUM = register(new MaterialType.Builder(id("vibranium"), () -> Ingredient.of(AllTags.itemC("ingots/vibranium"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 35f)
             .trait(AllTraits.DURABILITY, 9001f)
             .trait(AllTraits.MINING_TIER, 8)
@@ -47,7 +47,7 @@ public class AllthemodiumMaterials extends CompatMaterial {
             .modLoaded("allthemodium")
             .register(), INGOTS, true);
 
-    public static final MaterialType UNOBTAINIUM = register(new MaterialType.Builder("unobtainium", () -> Ingredient.of(AllTags.itemC("ingots/unobtainium"))).setSortOrder(sortOrder)
+    public static final MaterialType UNOBTAINIUM = register(new MaterialType.Builder(id("unobtainium"), () -> Ingredient.of(AllTags.itemC("ingots/unobtainium"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 50f)
             .trait(AllTraits.DURABILITY, 9001f)
             .trait(AllTraits.MINING_TIER, 9)

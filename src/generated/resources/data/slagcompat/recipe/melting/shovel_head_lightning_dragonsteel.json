@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:lightning_dragonsteel",
+        "slag:material_type": "slagcompat:lightning_dragonsteel",
         "slag:part_type": "slag:shovel_head"
       },
       "count": 1,

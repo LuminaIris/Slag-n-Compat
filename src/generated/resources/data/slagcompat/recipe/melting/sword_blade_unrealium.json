@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:unrealium",
+        "slag:material_type": "slagcompat:unrealium",
         "slag:part_type": "slag:sword_blade"
       },
       "count": 1,

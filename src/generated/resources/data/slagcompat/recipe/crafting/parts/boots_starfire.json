@@ -25,7 +25,7 @@
   ],
   "result": {
     "components": {
-      "slag:material_type": "slag:starfire",
+      "slag:material_type": "slagcompat:starfire",
       "slag:part_type": "slag:boots"
     },
     "count": 1,

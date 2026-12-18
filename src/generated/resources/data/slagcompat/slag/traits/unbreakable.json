@@ -1,0 +1,15 @@
+{
+  "color": "#5555FF",
+  "effects": [
+    {
+      "type": "slag:components",
+      "components": {
+        "minecraft:unbreakable": {
+          "show_in_tooltip": false
+        }
+      }
+    }
+  ],
+  "id": "slagcompat:unbreakable",
+  "sort_order": 1040
+}

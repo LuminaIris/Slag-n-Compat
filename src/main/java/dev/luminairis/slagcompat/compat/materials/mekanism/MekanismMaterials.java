@@ -14,7 +14,7 @@ import net.minecraft.world.item.crafting.Ingredient;
 @SuppressWarnings("unused")
 public class MekanismMaterials extends CompatMaterial {
 
-    public static final MaterialType REFINED_OBSIDIAN = register(new MaterialType.Builder("refined_obsidian", () -> Ingredient.of(AllTags.itemC("ingots/refined_obsidian"))).setSortOrder(sortOrder)
+    public static final MaterialType REFINED_OBSIDIAN = register(new MaterialType.Builder(id("refined_obsidian"), () -> Ingredient.of(AllTags.itemC("ingots/refined_obsidian"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 11f)
             .trait(AllTraits.DURABILITY, 4096f)
             .trait(AllTraits.MINING_TIER, 6)
@@ -27,7 +27,7 @@ public class MekanismMaterials extends CompatMaterial {
             .modLoaded("mekanism")
             .register(), INGOTS, false);
 
-    public static final MaterialType REFINED_GLOWSTONE = register(new MaterialType.Builder("refined_glowstone", () -> Ingredient.of(AllTags.itemC("ingots/refined_glowstone"))).setSortOrder(sortOrder)
+    public static final MaterialType REFINED_GLOWSTONE = register(new MaterialType.Builder(id("refined_glowstone"), () -> Ingredient.of(AllTags.itemC("ingots/refined_glowstone"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 6f)
             .trait(AllTraits.DURABILITY, 40f)
             .trait(AllTraits.MINING_TIER, 3)

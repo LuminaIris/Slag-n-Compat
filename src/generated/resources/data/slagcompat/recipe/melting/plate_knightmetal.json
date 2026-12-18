@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:knightmetal",
+        "slag:material_type": "slagcompat:knightmetal",
         "slag:part_type": "slag:plate"
       },
       "count": 1,

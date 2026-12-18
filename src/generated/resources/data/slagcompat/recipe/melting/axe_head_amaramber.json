@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:amaramber",
+        "slag:material_type": "slagcompat:amaramber",
         "slag:part_type": "slag:axe_head"
       },
       "count": 1,

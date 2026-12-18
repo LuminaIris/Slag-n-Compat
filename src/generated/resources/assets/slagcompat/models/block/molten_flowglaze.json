@@ -1,5 +1,5 @@
 {
   "textures": {
-    "particle": "slag:fluid/molten_flowglaze_still"
+    "particle": "slagcompat:fluid/molten_flowglaze_still"
   }
 }

@@ -1,0 +1,12 @@
+{
+  "effects": [
+    {
+      "type": "slag:attribute",
+      "attribute": "minecraft:generic.movement_speed",
+      "id": "minecraft:armor"
+    }
+  ],
+  "hidden": true,
+  "id": "slagcompat:speed",
+  "sort_order": 1000
+}

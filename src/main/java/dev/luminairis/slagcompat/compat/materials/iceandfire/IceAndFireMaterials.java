@@ -15,7 +15,7 @@ import net.minecraft.world.item.crafting.Ingredient;
 @SuppressWarnings("unused")
 public class IceAndFireMaterials extends CompatMaterial {
 
-    public static MaterialType FIRE_DRAGONSTEEL = register(new MaterialType.Builder("fire_dragonsteel", () -> Ingredient.of(AllTags.itemC("ingots/fire_dragonsteel"))).setSortOrder(sortOrder)
+    public static MaterialType FIRE_DRAGONSTEEL = register(new MaterialType.Builder(id("fire_dragonsteel"), () -> Ingredient.of(AllTags.itemC("ingots/fire_dragonsteel"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 32f)
             .trait(AllTraits.DURABILITY, 3250f)
             .trait(AllTraits.MINING_TIER, 6)
@@ -30,7 +30,7 @@ public class IceAndFireMaterials extends CompatMaterial {
             .modLoaded("iceandfire")
             .register(), INGOTS, false);
 
-    public static MaterialType ICE_DRAGONSTEEL = register(new MaterialType.Builder("ice_dragonsteel", () -> Ingredient.of(AllTags.itemC("ingots/ice_dragonsteel"))).setSortOrder(sortOrder)
+    public static MaterialType ICE_DRAGONSTEEL = register(new MaterialType.Builder(id("ice_dragonsteel"), () -> Ingredient.of(AllTags.itemC("ingots/ice_dragonsteel"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 28f)
             .trait(AllTraits.DURABILITY, 6500f)
             .trait(AllTraits.MINING_TIER, 6)
@@ -45,7 +45,7 @@ public class IceAndFireMaterials extends CompatMaterial {
             .modLoaded("iceandfire")
             .register(), INGOTS, false);
 
-    public static MaterialType LIGHTNING_DRAGONSTEEL = register(new MaterialType.Builder("lightning_dragonsteel", () -> Ingredient.of(AllTags.itemC("ingots/lightning_dragonsteel"))).setSortOrder(sortOrder)
+    public static MaterialType LIGHTNING_DRAGONSTEEL = register(new MaterialType.Builder(id("lightning_dragonsteel"), () -> Ingredient.of(AllTags.itemC("ingots/lightning_dragonsteel"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 38f)
             .trait(AllTraits.DURABILITY, 4096f)
             .trait(AllTraits.MINING_TIER, 6)

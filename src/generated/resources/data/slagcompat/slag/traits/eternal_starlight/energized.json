@@ -1,0 +1,18 @@
+{
+  "color": "#4DD0E1",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    }
+  ],
+  "effects": [
+    {
+      "type": "slagcompat:on_hit_ability",
+      "ability_key": "slagcompat:eternal_starlight/energized",
+      "args": []
+    }
+  ],
+  "id": "slagcompat:eternal_starlight/energized",
+  "sort_order": 1220
+}

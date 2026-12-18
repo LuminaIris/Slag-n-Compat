@@ -1,0 +1,22 @@
+{
+  "color": "#B9892E",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "effects": [
+    {
+      "type": "slagcompat:on_hit_ability",
+      "ability_key": "slagcompat:irons_spellbooks/havoc",
+      "args": [
+        "3",
+        "13",
+        "5"
+      ]
+    }
+  ],
+  "id": "slagcompat:irons_spellbooks/havoc",
+  "sort_order": 1130
+}

@@ -25,8 +25,7 @@
   ],
   "result": {
     "components": {
-      "minecraft:fire_resistant": {},
-      "slag:material_type": "slag:fiery",
+      "slag:material_type": "slagcompat:fiery",
       "slag:part_type": "slag:plate"
     },
     "count": 1,

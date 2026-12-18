@@ -25,7 +25,7 @@ public class CompatMaterialDatagen extends DatapackBuiltinEntriesProvider {
     }
 
     public CompatMaterialDatagen(PackOutput output, CompletableFuture<HolderLookup.Provider> registries) {
-        super(output, registries, BUILDER, Set.of("slag"));
+        super(output, registries, BUILDER, Set.of(SlagCompat.MODID));
     }
 
     @Override

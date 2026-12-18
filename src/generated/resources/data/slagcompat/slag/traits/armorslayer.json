@@ -1,0 +1,13 @@
+{
+  "color": "#C9D6C5",
+  "effects": [
+    {
+      "type": "slagcompat:bonus_damage",
+      "attribute_key": "minecraft:generic.armor",
+      "attribute_percentage": 0.4,
+      "attribute_target": "target"
+    }
+  ],
+  "id": "slagcompat:armorslayer",
+  "sort_order": 1030
+}

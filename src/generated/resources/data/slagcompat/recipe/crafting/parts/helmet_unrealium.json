@@ -25,7 +25,7 @@
   ],
   "result": {
     "components": {
-      "slag:material_type": "slag:unrealium",
+      "slag:material_type": "slagcompat:unrealium",
       "slag:part_type": "slag:helmet"
     },
     "count": 1,

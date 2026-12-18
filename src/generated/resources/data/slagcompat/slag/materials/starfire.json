@@ -1,0 +1,41 @@
+{
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "eternal_starlight"
+    }
+  ],
+  "id": "slagcompat:starfire",
+  "molten_fluid": "slagcompat:molten_starfire",
+  "repair_ingredient": {
+    "item": "eternal_starlight:starfire"
+  },
+  "sort_order": 1200,
+  "traits": [
+    {
+      "trait": "slag:attack_damage",
+      "value": 5.5
+    },
+    {
+      "trait": "slag:durability",
+      "value": 1000.0
+    },
+    {
+      "trait": "slag:mining_tier",
+      "value": 5.0
+    },
+    {
+      "trait": "slag:mining_speed",
+      "value": 8.5
+    },
+    {
+      "trait": "slag:enchantability",
+      "value": 15.0
+    },
+    {
+      "trait": "slag:armor",
+      "value": 7.0
+    },
+    "slagcompat:eternal_starlight/starsear"
+  ]
+}

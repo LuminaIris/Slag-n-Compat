@@ -2,219 +2,219 @@
     "sources": [
         {
             "type": "single",
-            "resource": "slag:fluid/molten_refined_obsidian_flow"
+            "resource": "slagcompat:fluid/molten_refined_obsidian_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_refined_obsidian_still"
+            "resource": "slagcompat:fluid/molten_refined_obsidian_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_refined_glowstone_flow"
+            "resource": "slagcompat:fluid/molten_refined_glowstone_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_refined_glowstone_still"
+            "resource": "slagcompat:fluid/molten_refined_glowstone_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_allthemodium_flow"
+            "resource": "slagcompat:fluid/molten_allthemodium_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_allthemodium_still"
+            "resource": "slagcompat:fluid/molten_allthemodium_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_vibranium_flow"
+            "resource": "slagcompat:fluid/molten_vibranium_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_vibranium_still"
+            "resource": "slagcompat:fluid/molten_vibranium_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_unobtainium_flow"
+            "resource": "slagcompat:fluid/molten_unobtainium_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_unobtainium_still"
+            "resource": "slagcompat:fluid/molten_unobtainium_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_fiery_flow"
+            "resource": "slagcompat:fluid/molten_fiery_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_fiery_still"
+            "resource": "slagcompat:fluid/molten_fiery_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_ironwood_flow"
+            "resource": "slagcompat:fluid/molten_ironwood_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_ironwood_still"
+            "resource": "slagcompat:fluid/molten_ironwood_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_knightmetal_flow"
+            "resource": "slagcompat:fluid/molten_knightmetal_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_knightmetal_still"
+            "resource": "slagcompat:fluid/molten_knightmetal_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_steeleaf_flow"
+            "resource": "slagcompat:fluid/molten_steeleaf_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_steeleaf_still"
+            "resource": "slagcompat:fluid/molten_steeleaf_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_fire_dragonsteel_flow"
+            "resource": "slagcompat:fluid/molten_fire_dragonsteel_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_fire_dragonsteel_still"
+            "resource": "slagcompat:fluid/molten_fire_dragonsteel_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_ice_dragonsteel_flow"
+            "resource": "slagcompat:fluid/molten_ice_dragonsteel_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_ice_dragonsteel_still"
+            "resource": "slagcompat:fluid/molten_ice_dragonsteel_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_lightning_dragonsteel_flow"
+            "resource": "slagcompat:fluid/molten_lightning_dragonsteel_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_lightning_dragonsteel_still"
+            "resource": "slagcompat:fluid/molten_lightning_dragonsteel_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_arcane_flow"
+            "resource": "slagcompat:fluid/molten_arcane_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_arcane_still"
+            "resource": "slagcompat:fluid/molten_arcane_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_mithril_flow"
+            "resource": "slagcompat:fluid/molten_mithril_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_mithril_still"
+            "resource": "slagcompat:fluid/molten_mithril_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_pyrium_flow"
+            "resource": "slagcompat:fluid/molten_pyrium_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_pyrium_still"
+            "resource": "slagcompat:fluid/molten_pyrium_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_deepsilver_flow"
+            "resource": "slagcompat:fluid/molten_deepsilver_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_deepsilver_still"
+            "resource": "slagcompat:fluid/molten_deepsilver_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_glacite_flow"
+            "resource": "slagcompat:fluid/molten_glacite_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_glacite_still"
+            "resource": "slagcompat:fluid/molten_glacite_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_thermal_springstone_flow"
+            "resource": "slagcompat:fluid/molten_thermal_springstone_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_thermal_springstone_still"
+            "resource": "slagcompat:fluid/molten_thermal_springstone_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_malarite_flow"
+            "resource": "slagcompat:fluid/molten_malarite_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_malarite_still"
+            "resource": "slagcompat:fluid/molten_malarite_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_starlit_diamond_flow"
+            "resource": "slagcompat:fluid/molten_starlit_diamond_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_starlit_diamond_still"
+            "resource": "slagcompat:fluid/molten_starlit_diamond_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_starfire_flow"
+            "resource": "slagcompat:fluid/molten_starfire_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_starfire_still"
+            "resource": "slagcompat:fluid/molten_starfire_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_flowglaze_flow"
+            "resource": "slagcompat:fluid/molten_flowglaze_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_flowglaze_still"
+            "resource": "slagcompat:fluid/molten_flowglaze_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_amaramber_flow"
+            "resource": "slagcompat:fluid/molten_amaramber_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_amaramber_still"
+            "resource": "slagcompat:fluid/molten_amaramber_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_aethersent_flow"
+            "resource": "slagcompat:fluid/molten_aethersent_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_aethersent_still"
+            "resource": "slagcompat:fluid/molten_aethersent_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_golem_steel_flow"
+            "resource": "slagcompat:fluid/molten_golem_steel_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_golem_steel_still"
+            "resource": "slagcompat:fluid/molten_golem_steel_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_unrealium_flow"
+            "resource": "slagcompat:fluid/molten_unrealium_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_unrealium_still"
+            "resource": "slagcompat:fluid/molten_unrealium_still"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_soul_dew_flow"
+            "resource": "slagcompat:fluid/molten_soul_dew_flow"
         },
         {
             "type": "single",
-            "resource": "slag:fluid/molten_soul_dew_still"
+            "resource": "slagcompat:fluid/molten_soul_dew_still"
         }
     ]
 }

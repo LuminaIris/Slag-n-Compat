@@ -15,7 +15,7 @@ import net.minecraft.world.item.crafting.Ingredient;
 @SuppressWarnings("unused")
 public class TwilightForestMaterials extends CompatMaterial {
 
-    public static MaterialType IRONWOOD = register(new MaterialType.Builder("ironwood", () -> Ingredient.of(AllTags.itemC("ingots/ironwood"))).setSortOrder(sortOrder)
+    public static MaterialType IRONWOOD = register(new MaterialType.Builder(id("ironwood"), () -> Ingredient.of(AllTags.itemC("ingots/ironwood"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 5f)
             .trait(AllTraits.DURABILITY, 512f)
             .trait(AllTraits.MINING_TIER, 4)
@@ -27,7 +27,7 @@ public class TwilightForestMaterials extends CompatMaterial {
             .modLoaded("twilightforest")
             .register(), INGOTS, true);
 
-    public static MaterialType STEELEAF = register(new MaterialType.Builder("steeleaf", () -> Ingredient.of(AllTags.itemC("ingots/steeleaf"))).setSortOrder(sortOrder)
+    public static MaterialType STEELEAF = register(new MaterialType.Builder(id("steeleaf"), () -> Ingredient.of(AllTags.itemC("ingots/steeleaf"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 6f)
             .trait(AllTraits.DURABILITY, 131f)
             .trait(AllTraits.MINING_TIER, 5)
@@ -39,7 +39,7 @@ public class TwilightForestMaterials extends CompatMaterial {
             .modLoaded("twilightforest")
             .register(), INGOTS, false);
 
-    public static MaterialType KNIGHTMETAL = register(new MaterialType.Builder("knightmetal", () -> Ingredient.of(AllTags.itemC("ingots/knightmetal"))).setSortOrder(sortOrder)
+    public static MaterialType KNIGHTMETAL = register(new MaterialType.Builder(id("knightmetal"), () -> Ingredient.of(AllTags.itemC("ingots/knightmetal"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 6f)
             .trait(AllTraits.DURABILITY, 512f)
             .trait(AllTraits.MINING_TIER, 5)
@@ -53,7 +53,7 @@ public class TwilightForestMaterials extends CompatMaterial {
             .modLoaded("twilightforest")
             .register(), INGOTS, true);
 
-    public static MaterialType FIERY = register(new MaterialType.Builder("fiery", () -> Ingredient.of(AllTags.itemC("ingots/fiery"))).setSortOrder(sortOrder)
+    public static MaterialType FIERY = register(new MaterialType.Builder(id("fiery"), () -> Ingredient.of(AllTags.itemC("ingots/fiery"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 7f)
             .trait(AllTraits.DURABILITY, 1024f)
             .trait(AllTraits.MINING_TIER, 6)

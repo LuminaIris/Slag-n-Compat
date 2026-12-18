@@ -13,7 +13,7 @@
   },
   "result": {
     "components": {
-      "slag:material_type": "slag:arcane",
+      "slag:material_type": "slagcompat:arcane",
       "slag:part_type": "slag:leggings"
     },
     "count": 1,

@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:refined_glowstone",
+        "slag:material_type": "slagcompat:refined_glowstone",
         "slag:part_type": "slag:chestplate"
       },
       "count": 1,

@@ -1,0 +1,19 @@
+{
+  "color": "#99E9FF",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "effects": [
+    {
+      "type": "slagcompat:bonus_damage",
+      "attribute_key": "irons_spellbooks:max_mana",
+      "attribute_percentage": 0.03,
+      "attribute_target": "self"
+    }
+  ],
+  "id": "slagcompat:irons_spellbooks/arcane",
+  "sort_order": 1120
+}

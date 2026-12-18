@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:mithril",
+        "slag:material_type": "slagcompat:mithril",
         "slag:part_type": "slag:helmet"
       },
       "count": 1,

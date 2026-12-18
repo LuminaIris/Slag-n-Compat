@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:golem_steel",
+        "slag:material_type": "slagcompat:golem_steel",
         "slag:part_type": "slag:chestplate"
       },
       "count": 1,

@@ -9,10 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "minecraft:unbreakable": {
-          "show_in_tooltip": false
-        },
-        "slag:material_type": "slag:vibranium",
+        "slag:material_type": "slagcompat:vibranium",
         "slag:part_type": "slag:chestplate"
       },
       "count": 1,

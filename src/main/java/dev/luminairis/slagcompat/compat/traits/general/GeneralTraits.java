@@ -19,15 +19,15 @@ import java.util.List;
 
 @SuppressWarnings("unused")
 public class GeneralTraits extends CompatTrait {
-    public static final TraitType SPEED = register(new TraitType.Builder("speed").hidden()
+    public static final TraitType SPEED = register(new TraitType.Builder(id("speed")).hidden()
             .effect(AttributeEffect.equipped(Attributes.MOVEMENT_SPEED, SlagEmbers.locMC("armor"))));
-    public static final TraitType IGNITING = register(new TraitType.Builder("igniting").color(0xF23800)
+    public static final TraitType IGNITING = register(new TraitType.Builder(id("igniting")).color(0xF23800)
             .effect(new OnHitAbility("slagcompat:igniting", List.of("120"))));
-    public static final TraitType FREEZING = register(new TraitType.Builder("freezing").color(0x9CDEFF)
+    public static final TraitType FREEZING = register(new TraitType.Builder(id("freezing")).color(0x9CDEFF)
             .effect(new OnHitAbility("slagcompat:freezing", List.of("160"))));
-    public static final TraitType ARMORSLAYER = register(new TraitType.Builder("armorslayer").color(0xC9D6C5)
+    public static final TraitType ARMORSLAYER = register(new TraitType.Builder(id("armorslayer")).color(0xC9D6C5)
             .effect(BonusDamage.attributeDamageOnly(Attributes.ARMOR.getKey(), 0.4f, AttributeTarget.TARGET)));
-    public static final TraitType UNBREAKABLE = register(new TraitType.Builder("unbreakable").color(0x5555FF)
+    public static final TraitType UNBREAKABLE = register(new TraitType.Builder(id("unbreakable")).color(0x5555FF)
             .effect(new ComponentsEffect(DataComponentPatch.builder().set(DataComponents.UNBREAKABLE, new Unbreakable(false)).build())));
 
     public static void register() {

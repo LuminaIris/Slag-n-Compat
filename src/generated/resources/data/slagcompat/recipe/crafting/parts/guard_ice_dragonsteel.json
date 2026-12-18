@@ -25,7 +25,7 @@
   ],
   "result": {
     "components": {
-      "slag:material_type": "slag:ice_dragonsteel",
+      "slag:material_type": "slagcompat:ice_dragonsteel",
       "slag:part_type": "slag:guard"
     },
     "count": 1,

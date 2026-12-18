@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:starfire",
+        "slag:material_type": "slagcompat:starfire",
         "slag:part_type": "slag:guard"
       },
       "count": 1,

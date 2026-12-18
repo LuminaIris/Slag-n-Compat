@@ -13,10 +13,7 @@
   },
   "result": {
     "components": {
-      "minecraft:unbreakable": {
-        "show_in_tooltip": false
-      },
-      "slag:material_type": "slag:vibranium",
+      "slag:material_type": "slagcompat:vibranium",
       "slag:part_type": "slag:hoe_head"
     },
     "count": 1,

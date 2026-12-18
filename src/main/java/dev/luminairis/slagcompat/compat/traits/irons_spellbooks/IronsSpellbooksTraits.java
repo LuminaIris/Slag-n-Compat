@@ -21,15 +21,15 @@ import java.util.List;
 @SuppressWarnings("unused")
 public class IronsSpellbooksTraits extends CompatTrait {
 
-    public static final TraitType MANA = register(new TraitType.Builder("irons_spellbooks/mana").modLoaded("irons_spellbooks").hidden()
+    public static final TraitType MANA = register(new TraitType.Builder(id("irons_spellbooks/mana")).modLoaded("irons_spellbooks").hidden()
             .effect(AttributeEffect.equipped(AttributeRegistry.MAX_MANA, SlagEmbers.locMC("armor")).rounded()));
-    public static final TraitType SPELL_RESIST = register(new TraitType.Builder("irons_spellbooks/spell_resist").modLoaded("irons_spellbooks").hidden()
+    public static final TraitType SPELL_RESIST = register(new TraitType.Builder(id("irons_spellbooks/spell_resist")).modLoaded("irons_spellbooks").hidden()
             .effect(AttributeEffect.equipped(AttributeRegistry.SPELL_RESIST, SlagEmbers.locMC("armor"))));
-    public static final TraitType SPELL_POWER = register(new TraitType.Builder("irons_spellbooks/spell_power").modLoaded("irons_spellbooks").hidden()
+    public static final TraitType SPELL_POWER = register(new TraitType.Builder(id("irons_spellbooks/spell_power")).modLoaded("irons_spellbooks").hidden()
             .effect(AttributeEffect.equipped(AttributeRegistry.SPELL_POWER, SlagEmbers.locMC("armor"))));
-    public static final TraitType ARCANE = register(new TraitType.Builder("irons_spellbooks/arcane").modLoaded("irons_spellbooks").color(0x99E9FF)
+    public static final TraitType ARCANE = register(new TraitType.Builder(id("irons_spellbooks/arcane")).modLoaded("irons_spellbooks").color(0x99E9FF)
             .effect(BonusDamage.attributeDamageOnly(AttributeRegistry.MAX_MANA.getKey(), 0.03f, AttributeTarget.SELF)));
-    public static final TraitType HAVOC = register(new TraitType.Builder("irons_spellbooks/havoc").modLoaded("irons_spellbooks").color(0xB9892E)
+    public static final TraitType HAVOC = register(new TraitType.Builder(id("irons_spellbooks/havoc")).modLoaded("irons_spellbooks").color(0xB9892E)
             .effect(new OnHitAbility("slagcompat:irons_spellbooks/havoc", List.of("3", "13", "5"))));
 
     public static void register() {

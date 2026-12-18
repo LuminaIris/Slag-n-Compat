@@ -9,10 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "minecraft:unbreakable": {
-          "show_in_tooltip": false
-        },
-        "slag:material_type": "slag:allthemodium",
+        "slag:material_type": "slagcompat:allthemodium",
         "slag:part_type": "slag:sword_blade"
       },
       "count": 1,

@@ -26,26 +26,26 @@ import net.minecraft.world.phys.Vec3;
 import java.util.List;
 
 public class EternalStarlightTraits extends CompatTrait {
-    public static final TraitType FIRE_RESISTENCE = register(new TraitType.Builder("eternal_starlight/fire_resistence").modLoaded("eternal_starlight").hidden()
+    public static final TraitType FIRE_RESISTENCE = register(new TraitType.Builder(id("eternal_starlight/fire_resistence")).modLoaded("eternal_starlight").hidden()
             .effect(AttributeEffect.equipped(ESAttributes.FIRE_RESISTANCE.asHolder(), SlagEmbers.locMC("armor"))));
-    public static final TraitType COLD_RESISTENCE = register(new TraitType.Builder("eternal_starlight/cold_resistence").modLoaded("eternal_starlight").hidden()
+    public static final TraitType COLD_RESISTENCE = register(new TraitType.Builder(id("eternal_starlight/cold_resistence")).modLoaded("eternal_starlight").hidden()
             .effect(AttributeEffect.equipped(ESAttributes.COLD_RESISTANCE.asHolder(), SlagEmbers.locMC("armor"))));
-    public static final TraitType METEOR_COUNTERATTACK_CHANCE = register(new TraitType.Builder("eternal_starlight/meteor_counterattack_chance").modLoaded("eternal_starlight").hidden()
+    public static final TraitType METEOR_COUNTERATTACK_CHANCE = register(new TraitType.Builder(id("eternal_starlight/meteor_counterattack_chance")).modLoaded("eternal_starlight").hidden()
             .effect(AttributeEffect.equipped(ESAttributes.METEOR_COUNTERATTACK_CHANCE.asHolder(), SlagEmbers.locMC("armor"))));
-    public static final TraitType ENEMY_FOLLOW_RANGE = register(new TraitType.Builder("eternal_starlight/enemy_follow_range").modLoaded("eternal_starlight").hidden()
+    public static final TraitType ENEMY_FOLLOW_RANGE = register(new TraitType.Builder(id("eternal_starlight/enemy_follow_range")).modLoaded("eternal_starlight").hidden()
             .effect(AttributeEffect.equipped(ESAttributes.ENEMY_FOLLOW_RANGE_MULTIPLIER.asHolder(), SlagEmbers.locMC("armor"))));
-    public static final TraitType PUNGENT = register(new TraitType.Builder("eternal_starlight/pungent").modLoaded("eternal_starlight").color(0x733B96)
+    public static final TraitType PUNGENT = register(new TraitType.Builder(id("eternal_starlight/pungent")).modLoaded("eternal_starlight").color(0x733B96)
             .effects(
                     new OnHitEffect(MobEffects.POISON, 80, 1, OnHitEffect.TARGET),
                     new OnHitEffect(MobEffects.CONFUSION, 120, 0, OnHitEffect.TARGET)
             ));
-    public static final TraitType STARSEAR = register(new TraitType.Builder("eternal_starlight/starsear").modLoaded("eternal_starlight").color(0xFC0F61)
+    public static final TraitType STARSEAR = register(new TraitType.Builder(id("eternal_starlight/starsear")).modLoaded("eternal_starlight").color(0xFC0F61)
             .effect(new OnHitEffect(ESMobEffects.STARFIRE.asHolder(), 60, 0, OnHitEffect.TARGET)));
-    public static final TraitType FRENZY = register(new TraitType.Builder("eternal_starlight/frenzy").modLoaded("eternal_starlight").color(0x66BA9E)
+    public static final TraitType FRENZY = register(new TraitType.Builder(id("eternal_starlight/frenzy")).modLoaded("eternal_starlight").color(0x66BA9E)
             .effect(StackingDamage.damageMultiplierOnly(4, 120, 0.1f)));
-    public static final TraitType METEOR_SHOWER = register(new TraitType.Builder("eternal_starlight/meteor_shower").modLoaded("eternal_starlight").color(0xB224FF)
+    public static final TraitType METEOR_SHOWER = register(new TraitType.Builder(id("eternal_starlight/meteor_shower")).modLoaded("eternal_starlight").color(0xB224FF)
             .effect(new OnHitAbility("slagcompat:eternal_starlight/meteor_shower")));
-    public static final TraitType ENERGIZED = register(new TraitType.Builder("eternal_starlight/energized").modLoaded("eternal_starlight").color(0x4DD0E1)
+    public static final TraitType ENERGIZED = register(new TraitType.Builder(id("eternal_starlight/energized")).modLoaded("eternal_starlight").color(0x4DD0E1)
             .effect(new OnHitAbility("slagcompat:eternal_starlight/energized")));
 
     public static void register() {

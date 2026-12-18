@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:fire_dragonsteel",
+        "slag:material_type": "slagcompat:fire_dragonsteel",
         "slag:part_type": "slag:plate"
       },
       "count": 1,

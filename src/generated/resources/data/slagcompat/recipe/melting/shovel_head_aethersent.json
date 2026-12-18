@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:aethersent",
+        "slag:material_type": "slagcompat:aethersent",
         "slag:part_type": "slag:shovel_head"
       },
       "count": 1,

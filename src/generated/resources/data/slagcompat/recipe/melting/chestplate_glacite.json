@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:glacite",
+        "slag:material_type": "slagcompat:glacite",
         "slag:part_type": "slag:chestplate"
       },
       "count": 1,

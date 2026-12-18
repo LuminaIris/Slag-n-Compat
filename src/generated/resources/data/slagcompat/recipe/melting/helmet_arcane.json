@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:arcane",
+        "slag:material_type": "slagcompat:arcane",
         "slag:part_type": "slag:helmet"
       },
       "count": 1,

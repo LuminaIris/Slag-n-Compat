@@ -9,7 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "slag:material_type": "slag:starlit_diamond",
+        "slag:material_type": "slagcompat:starlit_diamond",
         "slag:part_type": "slag:boots"
       },
       "count": 1,

@@ -17,7 +17,7 @@ import java.util.List;
 @SuppressWarnings("unused")
 public class IronsSpellbooksMaterials extends CompatMaterial {
 
-    public static MaterialType ARCANE = register(new MaterialType.Builder("arcane", () -> Ingredient.of(AllTags.itemC("ingots/arcane"))).setSortOrder(sortOrder)
+    public static MaterialType ARCANE = register(new MaterialType.Builder(id("arcane"), () -> Ingredient.of(AllTags.itemC("ingots/arcane"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 1f)
             .trait(AllTraits.DURABILITY, 256f)
             .trait(AllTraits.MINING_TIER, 4)
@@ -31,7 +31,7 @@ public class IronsSpellbooksMaterials extends CompatMaterial {
             .modLoaded("irons_spellbooks")
             .register(), INGOTS, false);
 
-    public static MaterialType MITHRIL = register(new MaterialType.Builder("mithril", () -> Ingredient.of(AllTags.itemC("ingots/mithril"))).setSortOrder(sortOrder)
+    public static MaterialType MITHRIL = register(new MaterialType.Builder(id("mithril"), () -> Ingredient.of(AllTags.itemC("ingots/mithril"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 7f)
             .trait(AllTraits.DURABILITY, 256f)
             .trait(AllTraits.MINING_TIER, 6)
@@ -45,7 +45,7 @@ public class IronsSpellbooksMaterials extends CompatMaterial {
             .modLoaded("irons_spellbooks")
             .register(), INGOTS, true);
 
-    public static MaterialType PYRIUM = register(new MaterialType.Builder("pyrium", () -> Ingredient.of(AllTags.itemC("ingots/pyrium"))).setSortOrder(sortOrder)
+    public static MaterialType PYRIUM = register(new MaterialType.Builder(id("pyrium"), () -> Ingredient.of(AllTags.itemC("ingots/pyrium"))).setSortOrder(sortOrder)
             .trait(AllTraits.ATTACK_DAMAGE, 12f)
             .trait(AllTraits.DURABILITY, 2048)
             .trait(AllTraits.MINING_TIER, 6)

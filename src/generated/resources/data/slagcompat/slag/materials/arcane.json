@@ -1,0 +1,46 @@
+{
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "irons_spellbooks"
+    }
+  ],
+  "id": "slagcompat:arcane",
+  "molten_fluid": "slagcompat:molten_arcane",
+  "repair_ingredient": {
+    "tag": "c:ingots/arcane"
+  },
+  "sort_order": 1120,
+  "texture": "soft",
+  "traits": [
+    {
+      "trait": "slag:attack_damage",
+      "value": 1.0
+    },
+    {
+      "trait": "slag:durability",
+      "value": 256.0
+    },
+    {
+      "trait": "slag:mining_tier",
+      "value": 4.0
+    },
+    {
+      "trait": "slag:mining_speed",
+      "value": 6.0
+    },
+    {
+      "trait": "slag:enchantability",
+      "value": 128.0
+    },
+    {
+      "trait": "slag:armor",
+      "value": 3.0
+    },
+    {
+      "trait": "slagcompat:irons_spellbooks/mana",
+      "value": 100.0
+    },
+    "slagcompat:irons_spellbooks/arcane"
+  ]
+}

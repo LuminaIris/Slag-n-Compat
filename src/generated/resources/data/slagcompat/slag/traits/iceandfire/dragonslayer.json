@@ -1,0 +1,22 @@
+{
+  "color": "#E6A895",
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "iceandfire"
+    }
+  ],
+  "effects": [
+    {
+      "type": "slagcompat:bonus_damage",
+      "bonus_damage": 4.0,
+      "target_types": [
+        "iceandfire:fire_dragon",
+        "iceandfire:ice_dragon",
+        "iceandfire:lightning_dragon"
+      ]
+    }
+  ],
+  "id": "slagcompat:iceandfire/dragonslayer",
+  "sort_order": 1050
+}

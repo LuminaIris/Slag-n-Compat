@@ -1,0 +1,50 @@
+{
+  "conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "allthemodium"
+    }
+  ],
+  "id": "slagcompat:unobtainium",
+  "molten_fluid": "slagcompat:molten_unobtainium",
+  "repair_ingredient": {
+    "tag": "c:ingots/unobtainium"
+  },
+  "sort_order": 1040,
+  "texture": "soft",
+  "traits": [
+    {
+      "trait": "slag:attack_damage",
+      "value": 50.0
+    },
+    {
+      "trait": "slag:durability",
+      "value": 9001.0
+    },
+    {
+      "trait": "slag:mining_tier",
+      "value": 9.0
+    },
+    {
+      "trait": "slag:mining_speed",
+      "value": 35.0
+    },
+    {
+      "trait": "slag:enchantability",
+      "value": 125.0
+    },
+    {
+      "trait": "slag:armor",
+      "value": 13.0
+    },
+    {
+      "trait": "slag:armor_toughness",
+      "value": 15.0
+    },
+    {
+      "trait": "slag:knockback_resistance",
+      "value": 1.0
+    },
+    "slagcompat:unbreakable"
+  ]
+}

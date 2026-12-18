@@ -9,8 +9,7 @@
   "ingredients": [
     {
       "components": {
-        "minecraft:fire_resistant": {},
-        "slag:material_type": "slag:thermal_springstone",
+        "slag:material_type": "slagcompat:thermal_springstone",
         "slag:part_type": "slag:pickaxe_head"
       },
       "count": 1,
